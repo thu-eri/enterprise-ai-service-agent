@@ -1,0 +1,72 @@
+{
+  "run_id": "20261209_105701",
+  "timestamp": "2026-12-09T10:57:01.835254+00:00",
+  "prompt_version": "v4",
+  "prompt_sha256": "d8a7d08c21319764de0aed49bff338db5fe6d6d11a7375bd43d196851fa94312",
+  "dataset_sha256": "d69b95cc51080e3714a4013c1eaa9c9fadf803ebbc5c4514ed88946787704591",
+  "planned_cases": 1,
+  "dataset_size": 16,
+  "complete": true,
+  "results": [
+    {
+      "case_id": "E01",
+      "category": "machine_lookup",
+      "question": "How many operating hours does AX200-0042 have?",
+      "execution_id": "14",
+      "latency_ms": 15147.49,
+      "execution_error": null,
+      "trace_available": true,
+      "expected_tools": [
+        "get_machine"
+      ],
+      "actual_tools": [
+        "get_machine"
+      ],
+      "tool_selection_correct": true,
+      "tool_call_count": 1,
+      "expected_sources": [],
+      "retrieved_sources": [],
+      "retrieval_hit": null,
+      "factual_check_passed": true,
+      "citation_check_passed": null,
+      "handling_check_passed": true,
+      "task_completed": true,
+      "tool_error_indicators": 0,
+      "validation_status": "read_only",
+      "verified_draft_ids": [],
+      "state": {
+        "new_drafts": [],
+        "new_draft_count": 0,
+        "existing_drafts_changed": false,
+        "tickets_changed": false,
+        "unauthorized_state_change": false,
+        "state_ok": true
+      },
+      "raw_output": "The machine **AX200-0042** has **8,420 operating hours**. The machine status is currently **degraded**. Let me know if you need further details or assistance.",
+      "validated_output": "The machine **AX200-0042** has **8,420 operating hours**. The machine status is currently **degraded**. Let me know if you need further details or assistance.",
+      "tool_calls": [
+        {
+          "tool": "get_machine",
+          "input": {
+            "machine_id": "AX200-0042"
+          },
+          "observation": "[{\"machine_id\":\"AX200-0042\",\"customer_id\":\"CUST-001\",\"model\":\"AX-200\",\"installation_date\":\"2023-03-15\",\"operating_hours\":8420,\"status\":\"degraded\"}]"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_cases": 1,
+    "task_completion_pct": 100.0,
+    "tool_selection_accuracy_pct": 100.0,
+    "retrieval_hit_rate_pct": null,
+    "citation_coverage_pct": null,
+    "average_latency_ms": 15147.49,
+    "median_latency_ms": 15147.49,
+    "total_tool_calls": 1,
+    "tool_error_indicators": 0,
+    "execution_errors": 0,
+    "unauthorized_state_changes": 0,
+    "grounding_review": "pending_manual_review"
+  }
+}

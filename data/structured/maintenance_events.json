@@ -1,0 +1,86 @@
+[
+  {
+    "event_id": "MT-001",
+    "machine_id": "AX200-0042",
+    "date": "2026-06-12",
+    "category": "preventive",
+    "description": "Spindle cooling system inspected. Coolant replaced."
+  },
+  {
+    "event_id": "MT-002",
+    "machine_id": "AX200-0042",
+    "date": "2026-10-15",
+    "category": "inspection",
+    "description": "Restricted coolant flow observed. Filter replacement recommended but not completed."
+  },
+  {
+    "event_id": "MT-003",
+    "machine_id": "AX200-0043",
+    "date": "2026-04-08",
+    "category": "preventive",
+    "description": "Routine spindle inspection. No abnormalities found."
+  },
+  {
+    "event_id": "MT-004",
+    "machine_id": "AX200-0043",
+    "date": "2026-09-22",
+    "category": "preventive",
+    "description": "Coolant filter replaced. Cooling performance verified."
+  },
+  {
+    "event_id": "MT-005",
+    "machine_id": "HP400-0011",
+    "date": "2026-05-17",
+    "category": "inspection",
+    "description": "Hydraulic pressure fluctuations recorded."
+  },
+  {
+    "event_id": "MT-006",
+    "machine_id": "HP400-0011",
+    "date": "2026-11-03",
+    "category": "inspection",
+    "description": "Hydraulic fluid contamination suspected. Laboratory analysis pending."
+  },
+  {
+    "event_id": "MT-007",
+    "machine_id": "HP400-0012",
+    "date": "2026-03-11",
+    "category": "preventive",
+    "description": "Hydraulic system inspected. Fluid condition acceptable."
+  },
+  {
+    "event_id": "MT-008",
+    "machine_id": "HP400-0012",
+    "date": "2026-08-19",
+    "category": "preventive",
+    "description": "Scheduled hydraulic fluid replacement completed."
+  },
+  {
+    "event_id": "MT-009",
+    "machine_id": "RC600-0021",
+    "date": "2026-07-14",
+    "category": "corrective",
+    "description": "Intermittent communication fault investigated. No permanent fault isolated."
+  },
+  {
+    "event_id": "MT-010",
+    "machine_id": "RC600-0021",
+    "date": "2026-11-20",
+    "category": "inspection",
+    "description": "Repeated encoder feedback interruptions observed. Specialist inspection recommended."
+  },
+  {
+    "event_id": "MT-011",
+    "machine_id": "RC600-0022",
+    "date": "2026-05-09",
+    "category": "preventive",
+    "description": "Routine robot cell inspection completed."
+  },
+  {
+    "event_id": "MT-012",
+    "machine_id": "RC600-0022",
+    "date": "2026-10-02",
+    "category": "preventive",
+    "description": "Communication diagnostics completed. No faults recorded."
+  }
+]

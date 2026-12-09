@@ -1,0 +1,50 @@
+[
+  {
+    "machine_id": "AX200-0042",
+    "customer_id": "CUST-001",
+    "model": "AX-200",
+    "installation_date": "2023-03-15",
+    "operating_hours": 8420,
+    "status": "degraded"
+  },
+  {
+    "machine_id": "AX200-0043",
+    "customer_id": "CUST-002",
+    "model": "AX-200",
+    "installation_date": "2024-06-10",
+    "operating_hours": 4210,
+    "status": "operational"
+  },
+  {
+    "machine_id": "HP400-0011",
+    "customer_id": "CUST-001",
+    "model": "HP-400",
+    "installation_date": "2022-09-20",
+    "operating_hours": 12400,
+    "status": "degraded"
+  },
+  {
+    "machine_id": "HP400-0012",
+    "customer_id": "CUST-003",
+    "model": "HP-400",
+    "installation_date": "2024-02-05",
+    "operating_hours": 5100,
+    "status": "operational"
+  },
+  {
+    "machine_id": "RC600-0021",
+    "customer_id": "CUST-002",
+    "model": "RC-600",
+    "installation_date": "2023-11-12",
+    "operating_hours": 6720,
+    "status": "offline"
+  },
+  {
+    "machine_id": "RC600-0022",
+    "customer_id": "CUST-003",
+    "model": "RC-600",
+    "installation_date": "2025-01-18",
+    "operating_hours": 2380,
+    "status": "operational"
+  }
+]

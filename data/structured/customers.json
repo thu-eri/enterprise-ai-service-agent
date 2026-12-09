@@ -1,0 +1,17 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "name": "Northbridge Manufacturing",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "CUST-002",
+    "name": "Meridian Components",
+    "country": "United Kingdom"
+  },
+  {
+    "customer_id": "CUST-003",
+    "name": "Summit Industrial Technologies",
+    "country": "United States"
+  }
+]
